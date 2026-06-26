@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Babys Impresiones</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#FFF8FD;
+color:#444;
+}
+
+header{
+background:linear-gradient(135deg,#C084FC,#F9A8D4);
+padding:70px 20px;
+text-align:center;
+color:white;
+}
+
+header h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+header p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.boton{
+display:inline-block;
+background:white;
+color:#A855F7;
+padding:15px 35px;
+border-radius:40px;
+font-weight:bold;
+text-decoration:none;
+transition:.3s;
+}
+
+.boton:hover{
+transform:scale(1.05);
+}
+
+nav{
+background:white;
+display:flex;
+justify-content:center;
+gap:25px;
+padding:18px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:999;
+}
+
+nav a{
+text-decoration:none;
+color:#7E22CE;
+font-weight:600;
+}
+
+section{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+
+.titulo{
+text-align:center;
+font-size:35px;
+color:#7E22CE;
+margin-bottom:40px;
+}
+
+.categorias{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.categoria{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+cursor:pointer;
+}
+
+.categoria:hover{
+transform:translateY(-5px);
+}
+
+.categoria h3{
+margin-top:10px;
+color:#7E22CE;
+}
+
+.productos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.producto{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.producto:hover{
+transform:translateY(-6px);
+}
+
+.producto img{
+width:100%;
+height:220px;
+object-fit:cover;
+background:#eee;
+}
+
+.info{
+padding:20px;
+}
+
+.info h3{
+color:#7E22CE;
+margin-bottom:10px;
+}
+
+.precio{
+font-size:24px;
+font-weight:bold;
+color:#EC4899;
+margin:15px 0;
+}
+
+button{
+width:100%;
+padding:14px;
+background:#EC4899;
+border:none;
+color:white;
+font-size:16px;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#DB2777;
+}
+
+footer{
+background:#6B21A8;
+color:white;
+text-align:center;
+padding:40px 20px;
+margin-top:60px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Babys Impresiones</h1>
+
+<p>Vos lo soñás, nosotros lo imprimimos ✨</p>
+
+<a href="#catalogo" class="boton">
+Ver Catálogo
+</a>
+
+</header>
+
+<nav>
+
+<a href="#">Inicio</a>
+
+<a href="#catalogo">Catálogo</a>
+
+<a href="#">Promociones</a>
+
+<a href="#">Galería</a>
+
+<a href="#">Contacto</a>
+
+</nav>
+
+<section>
+
+<h2 class="titulo">
+Nuestras Categorías
+</h2>
+
+<div class="categorias">
+
+<div class="categoria">
+<h3>���� Papelería Creativa</h3>
+</div>
+
+<div class="categoria">
+<h3>🖨️ Impresiones</h3>
+</div>
+
+<div class="categoria">
+<h3>✨ Sublimación</h3>
+</div>
+
+<div class="categoria">
+<h3>🎁 Regalería</h3>
+</div>
+
+<div class="categoria">
+<h3>🎉 Eventos</h3>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>&copy; 2024 Babys Impresiones. Todos los derechos reservados.</p>
+<p>Hecho con ❤️ en Argentina</p>
+</footer>
+
+</body>
+
+</html>
